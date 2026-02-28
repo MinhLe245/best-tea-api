@@ -1,0 +1,651 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|f:\\phanmemmanguonmo\\quanlyquannuoc\\qlnuoc.web.api\\qlnuoc.web.api\\models\\apdungkhuyenmai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|solutionrelative:qlnuoc.web.api\\models\\apdungkhuyenmai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|f:\\phanmemmanguonmo\\quanlyquannuoc\\qlnuoc.web.api\\qlnuoc.web.api\\dto\\thongkedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|solutionrelative:qlnuoc.web.api\\dto\\thongkedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|f:\\phanmemmanguonmo\\quanlyquannuoc\\qlnuoc.web.api\\qlnuoc.web.api\\dto\\taodonhangdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|solutionrelative:qlnuoc.web.api\\dto\\taodonhangdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|f:\\phanmemmanguonmo\\quanlyquannuoc\\qlnuoc.web.api\\qlnuoc.web.api\\dto\\taikhoandto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|solutionrelative:qlnuoc.web.api\\dto\\taikhoandto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|f:\\phanmemmanguonmo\\quanlyquannuoc\\qlnuoc.web.api\\qlnuoc.web.api\\dto\\sanphamdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|solutionrelative:qlnuoc.web.api\\dto\\sanphamdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|f:\\phanmemmanguonmo\\quanlyquannuoc\\qlnuoc.web.api\\qlnuoc.web.api\\dto\\phancarequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|solutionrelative:qlnuoc.web.api\\dto\\phancarequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|f:\\phanmemmanguonmo\\quanlyquannuoc\\qlnuoc.web.api\\qlnuoc.web.api\\dto\\nhanviendto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|solutionrelative:qlnuoc.web.api\\dto\\nhanviendto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|f:\\phanmemmanguonmo\\quanlyquannuoc\\qlnuoc.web.api\\qlnuoc.web.api\\dto\\menuchinhanhdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|solutionrelative:qlnuoc.web.api\\dto\\menuchinhanhdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|f:\\phanmemmanguonmo\\quanlyquannuoc\\qlnuoc.web.api\\qlnuoc.web.api\\dto\\luongdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|solutionrelative:qlnuoc.web.api\\dto\\luongdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|f:\\phanmemmanguonmo\\quanlyquannuoc\\qlnuoc.web.api\\qlnuoc.web.api\\dto\\loaisanphamdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|solutionrelative:qlnuoc.web.api\\dto\\loaisanphamdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|f:\\phanmemmanguonmo\\quanlyquannuoc\\qlnuoc.web.api\\qlnuoc.web.api\\dto\\kichcodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|solutionrelative:qlnuoc.web.api\\dto\\kichcodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|f:\\phanmemmanguonmo\\quanlyquannuoc\\qlnuoc.web.api\\qlnuoc.web.api\\dto\\khachhangtaomoidto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|solutionrelative:qlnuoc.web.api\\dto\\khachhangtaomoidto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|f:\\phanmemmanguonmo\\quanlyquannuoc\\qlnuoc.web.api\\qlnuoc.web.api\\dto\\khachhangdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|solutionrelative:qlnuoc.web.api\\dto\\khachhangdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|f:\\phanmemmanguonmo\\quanlyquannuoc\\qlnuoc.web.api\\qlnuoc.web.api\\dto\\donhangsummarydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|solutionrelative:qlnuoc.web.api\\dto\\donhangsummarydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|f:\\phanmemmanguonmo\\quanlyquannuoc\\qlnuoc.web.api\\qlnuoc.web.api\\dto\\donhanghistorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|solutionrelative:qlnuoc.web.api\\dto\\donhanghistorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|f:\\phanmemmanguonmo\\quanlyquannuoc\\qlnuoc.web.api\\qlnuoc.web.api\\dto\\donhanggroupedbydatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|solutionrelative:qlnuoc.web.api\\dto\\donhanggroupedbydatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|f:\\phanmemmanguonmo\\quanlyquannuoc\\qlnuoc.web.api\\qlnuoc.web.api\\dto\\diemdanhviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|solutionrelative:qlnuoc.web.api\\dto\\diemdanhviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|f:\\phanmemmanguonmo\\quanlyquannuoc\\qlnuoc.web.api\\qlnuoc.web.api\\dto\\chitietngaycongdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|solutionrelative:qlnuoc.web.api\\dto\\chitietngaycongdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|f:\\phanmemmanguonmo\\quanlyquannuoc\\qlnuoc.web.api\\qlnuoc.web.api\\dto\\chitietdonhangdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|solutionrelative:qlnuoc.web.api\\dto\\chitietdonhangdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|f:\\phanmemmanguonmo\\quanlyquannuoc\\qlnuoc.web.api\\qlnuoc.web.api\\dto\\chinhanhdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|solutionrelative:qlnuoc.web.api\\dto\\chinhanhdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|f:\\phanmemmanguonmo\\quanlyquannuoc\\qlnuoc.web.api\\qlnuoc.web.api\\dto\\capnhatdiemdanhrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|solutionrelative:qlnuoc.web.api\\dto\\capnhatdiemdanhrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|f:\\phanmemmanguonmo\\quanlyquannuoc\\qlnuoc.web.api\\qlnuoc.web.api\\controllers\\thongkecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|solutionrelative:qlnuoc.web.api\\controllers\\thongkecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|f:\\phanmemmanguonmo\\quanlyquannuoc\\qlnuoc.web.api\\qlnuoc.web.api\\controllers\\taikhoancontroller.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|solutionrelative:qlnuoc.web.api\\controllers\\taikhoancontroller.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|f:\\phanmemmanguonmo\\quanlyquannuoc\\qlnuoc.web.api\\qlnuoc.web.api\\controllers\\qlsanphamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|solutionrelative:qlnuoc.web.api\\controllers\\qlsanphamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|f:\\phanmemmanguonmo\\quanlyquannuoc\\qlnuoc.web.api\\qlnuoc.web.api\\controllers\\qlloaispcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|solutionrelative:qlnuoc.web.api\\controllers\\qlloaispcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|f:\\phanmemmanguonmo\\quanlyquannuoc\\qlnuoc.web.api\\qlnuoc.web.api\\controllers\\qlkichcocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|solutionrelative:qlnuoc.web.api\\controllers\\qlkichcocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|f:\\phanmemmanguonmo\\quanlyquannuoc\\qlnuoc.web.api\\qlnuoc.web.api\\controllers\\nhanviencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|solutionrelative:qlnuoc.web.api\\controllers\\nhanviencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|f:\\phanmemmanguonmo\\quanlyquannuoc\\qlnuoc.web.api\\qlnuoc.web.api\\controllers\\menuchinhanhcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|solutionrelative:qlnuoc.web.api\\controllers\\menuchinhanhcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|f:\\phanmemmanguonmo\\quanlyquannuoc\\qlnuoc.web.api\\qlnuoc.web.api\\controllers\\lichsudonhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|solutionrelative:qlnuoc.web.api\\controllers\\lichsudonhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|f:\\phanmemmanguonmo\\quanlyquannuoc\\qlnuoc.web.api\\qlnuoc.web.api\\controllers\\khachhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|solutionrelative:qlnuoc.web.api\\controllers\\khachhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|f:\\phanmemmanguonmo\\quanlyquannuoc\\qlnuoc.web.api\\qlnuoc.web.api\\controllers\\donhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|solutionrelative:qlnuoc.web.api\\controllers\\donhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|f:\\phanmemmanguonmo\\quanlyquannuoc\\qlnuoc.web.api\\qlnuoc.web.api\\controllers\\diemdanhcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|solutionrelative:qlnuoc.web.api\\controllers\\diemdanhcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|f:\\phanmemmanguonmo\\quanlyquannuoc\\qlnuoc.web.api\\qlnuoc.web.api\\models\\chitietdonhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|solutionrelative:qlnuoc.web.api\\models\\chitietdonhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|f:\\phanmemmanguonmo\\quanlyquannuoc\\qlnuoc.web.api\\qlnuoc.web.api\\models\\donhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|solutionrelative:qlnuoc.web.api\\models\\donhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|f:\\phanmemmanguonmo\\quanlyquannuoc\\qlnuoc.web.api\\qlnuoc.web.api\\models\\nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|solutionrelative:qlnuoc.web.api\\models\\nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|f:\\phanmemmanguonmo\\quanlyquannuoc\\qlnuoc.web.api\\qlnuoc.web.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C025D8B1-6852-46D1-9DDD-E9D275A0264E}|QLNuoc.Web.API\\QLNuoc.Web.API.csproj|solutionrelative:qlnuoc.web.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 352,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "NhanVien.cs",
+              "DocumentMoniker": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\Models\\NhanVien.cs",
+              "RelativeDocumentMoniker": "QLNuoc.Web.API\\Models\\NhanVien.cs",
+              "ToolTip": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\Models\\NhanVien.cs",
+              "RelativeToolTip": "QLNuoc.Web.API\\Models\\NhanVien.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAowBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T13:32:35.394Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ApDungKhuyenMai.cs",
+              "DocumentMoniker": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\Models\\ApDungKhuyenMai.cs",
+              "RelativeDocumentMoniker": "QLNuoc.Web.API\\Models\\ApDungKhuyenMai.cs",
+              "ToolTip": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\Models\\ApDungKhuyenMai.cs",
+              "RelativeToolTip": "QLNuoc.Web.API\\Models\\ApDungKhuyenMai.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T03:17:30.63Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ThongKeDTO.cs",
+              "DocumentMoniker": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\DTO\\ThongKeDTO.cs",
+              "RelativeDocumentMoniker": "QLNuoc.Web.API\\DTO\\ThongKeDTO.cs",
+              "ToolTip": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\DTO\\ThongKeDTO.cs",
+              "RelativeToolTip": "QLNuoc.Web.API\\DTO\\ThongKeDTO.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T03:17:22.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TaiKhoanDTO.cs",
+              "DocumentMoniker": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\DTO\\TaiKhoanDTO.cs",
+              "RelativeDocumentMoniker": "QLNuoc.Web.API\\DTO\\TaiKhoanDTO.cs",
+              "ToolTip": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\DTO\\TaiKhoanDTO.cs",
+              "RelativeToolTip": "QLNuoc.Web.API\\DTO\\TaiKhoanDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T03:17:13.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SanPhamDTO.cs",
+              "DocumentMoniker": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\DTO\\SanPhamDTO.cs",
+              "RelativeDocumentMoniker": "QLNuoc.Web.API\\DTO\\SanPhamDTO.cs",
+              "ToolTip": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\DTO\\SanPhamDTO.cs*",
+              "RelativeToolTip": "QLNuoc.Web.API\\DTO\\SanPhamDTO.cs*",
+              "ViewState": "AgIAABoAAAAAAAAAAAAmwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T03:17:07.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PhanCaRequest.cs",
+              "DocumentMoniker": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\DTO\\PhanCaRequest.cs",
+              "RelativeDocumentMoniker": "QLNuoc.Web.API\\DTO\\PhanCaRequest.cs",
+              "ToolTip": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\DTO\\PhanCaRequest.cs",
+              "RelativeToolTip": "QLNuoc.Web.API\\DTO\\PhanCaRequest.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T03:17:04.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "NhanVienDTO.cs",
+              "DocumentMoniker": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\DTO\\NhanVienDTO.cs",
+              "RelativeDocumentMoniker": "QLNuoc.Web.API\\DTO\\NhanVienDTO.cs",
+              "ToolTip": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\DTO\\NhanVienDTO.cs",
+              "RelativeToolTip": "QLNuoc.Web.API\\DTO\\NhanVienDTO.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAmwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T03:16:59.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LuongDto.cs",
+              "DocumentMoniker": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\DTO\\LuongDto.cs",
+              "RelativeDocumentMoniker": "QLNuoc.Web.API\\DTO\\LuongDto.cs",
+              "ToolTip": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\DTO\\LuongDto.cs",
+              "RelativeToolTip": "QLNuoc.Web.API\\DTO\\LuongDto.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAA9wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T03:16:22.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoaiSanPhamDTO.cs",
+              "DocumentMoniker": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\DTO\\LoaiSanPhamDTO.cs",
+              "RelativeDocumentMoniker": "QLNuoc.Web.API\\DTO\\LoaiSanPhamDTO.cs",
+              "ToolTip": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\DTO\\LoaiSanPhamDTO.cs*",
+              "RelativeToolTip": "QLNuoc.Web.API\\DTO\\LoaiSanPhamDTO.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T03:16:19.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "KichCoDTO.cs",
+              "DocumentMoniker": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\DTO\\KichCoDTO.cs",
+              "RelativeDocumentMoniker": "QLNuoc.Web.API\\DTO\\KichCoDTO.cs",
+              "ToolTip": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\DTO\\KichCoDTO.cs",
+              "RelativeToolTip": "QLNuoc.Web.API\\DTO\\KichCoDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T03:16:17.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "KhachHangTaoMoiDTO.cs",
+              "DocumentMoniker": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\DTO\\KhachHangTaoMoiDTO.cs",
+              "RelativeDocumentMoniker": "QLNuoc.Web.API\\DTO\\KhachHangTaoMoiDTO.cs",
+              "ToolTip": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\DTO\\KhachHangTaoMoiDTO.cs*",
+              "RelativeToolTip": "QLNuoc.Web.API\\DTO\\KhachHangTaoMoiDTO.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T03:16:09.362Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "KhachHangDTO.cs",
+              "DocumentMoniker": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\DTO\\KhachHangDTO.cs",
+              "RelativeDocumentMoniker": "QLNuoc.Web.API\\DTO\\KhachHangDTO.cs",
+              "ToolTip": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\DTO\\KhachHangDTO.cs*",
+              "RelativeToolTip": "QLNuoc.Web.API\\DTO\\KhachHangDTO.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T03:15:59.884Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DonHangSummaryDTO.cs",
+              "DocumentMoniker": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\DTO\\DonHangSummaryDTO.cs",
+              "RelativeDocumentMoniker": "QLNuoc.Web.API\\DTO\\DonHangSummaryDTO.cs",
+              "ToolTip": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\DTO\\DonHangSummaryDTO.cs",
+              "RelativeToolTip": "QLNuoc.Web.API\\DTO\\DonHangSummaryDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T03:15:46.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DonHangGroupedByDateDTO.cs",
+              "DocumentMoniker": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\DTO\\DonHangGroupedByDateDTO.cs",
+              "RelativeDocumentMoniker": "QLNuoc.Web.API\\DTO\\DonHangGroupedByDateDTO.cs",
+              "ToolTip": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\DTO\\DonHangGroupedByDateDTO.cs*",
+              "RelativeToolTip": "QLNuoc.Web.API\\DTO\\DonHangGroupedByDateDTO.cs*",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T03:15:29.88Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DiemDanhViewModel.cs",
+              "DocumentMoniker": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\DTO\\DiemDanhViewModel.cs",
+              "RelativeDocumentMoniker": "QLNuoc.Web.API\\DTO\\DiemDanhViewModel.cs",
+              "ToolTip": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\DTO\\DiemDanhViewModel.cs*",
+              "RelativeToolTip": "QLNuoc.Web.API\\DTO\\DiemDanhViewModel.cs*",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA3wA8AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T03:15:17.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ChiTietNgayCongDto.cs",
+              "DocumentMoniker": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\DTO\\ChiTietNgayCongDto.cs",
+              "RelativeDocumentMoniker": "QLNuoc.Web.API\\DTO\\ChiTietNgayCongDto.cs",
+              "ToolTip": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\DTO\\ChiTietNgayCongDto.cs*",
+              "RelativeToolTip": "QLNuoc.Web.API\\DTO\\ChiTietNgayCongDto.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T03:15:13.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ChiNhanhDTO.cs",
+              "DocumentMoniker": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\DTO\\ChiNhanhDTO.cs",
+              "RelativeDocumentMoniker": "QLNuoc.Web.API\\DTO\\ChiNhanhDTO.cs",
+              "ToolTip": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\DTO\\ChiNhanhDTO.cs",
+              "RelativeToolTip": "QLNuoc.Web.API\\DTO\\ChiNhanhDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T03:15:03.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CapNhatDiemDanhRequest.cs",
+              "DocumentMoniker": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\DTO\\CapNhatDiemDanhRequest.cs",
+              "RelativeDocumentMoniker": "QLNuoc.Web.API\\DTO\\CapNhatDiemDanhRequest.cs",
+              "ToolTip": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\DTO\\CapNhatDiemDanhRequest.cs*",
+              "RelativeToolTip": "QLNuoc.Web.API\\DTO\\CapNhatDiemDanhRequest.cs*",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBYAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T03:14:53.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "QLSanPhamController.cs",
+              "DocumentMoniker": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\Controllers\\QLSanPhamController.cs",
+              "RelativeDocumentMoniker": "QLNuoc.Web.API\\Controllers\\QLSanPhamController.cs",
+              "ToolTip": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\Controllers\\QLSanPhamController.cs",
+              "RelativeToolTip": "QLNuoc.Web.API\\Controllers\\QLSanPhamController.cs",
+              "ViewState": "AgIAAIgAAAAAAAAAAAAwwJAAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T03:13:28.597Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "QLLoaiSpController.cs",
+              "DocumentMoniker": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\Controllers\\QLLoaiSpController.cs",
+              "RelativeDocumentMoniker": "QLNuoc.Web.API\\Controllers\\QLLoaiSpController.cs",
+              "ToolTip": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\Controllers\\QLLoaiSpController.cs*",
+              "RelativeToolTip": "QLNuoc.Web.API\\Controllers\\QLLoaiSpController.cs*",
+              "ViewState": "AgIAADkAAAAAAAAAAAAowDwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T03:13:18.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "QLKichCoController.cs",
+              "DocumentMoniker": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\Controllers\\QLKichCoController.cs",
+              "RelativeDocumentMoniker": "QLNuoc.Web.API\\Controllers\\QLKichCoController.cs",
+              "ToolTip": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\Controllers\\QLKichCoController.cs",
+              "RelativeToolTip": "QLNuoc.Web.API\\Controllers\\QLKichCoController.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAqwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T03:13:15.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "NhanVienController.cs",
+              "DocumentMoniker": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\Controllers\\NhanVienController.cs",
+              "RelativeDocumentMoniker": "QLNuoc.Web.API\\Controllers\\NhanVienController.cs",
+              "ToolTip": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\Controllers\\NhanVienController.cs",
+              "RelativeToolTip": "QLNuoc.Web.API\\Controllers\\NhanVienController.cs",
+              "ViewState": "AgIAAKMAAAAAAAAAAAAwwKkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T03:12:37.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "LichSuDonHangController.cs",
+              "DocumentMoniker": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\Controllers\\LichSuDonHangController.cs",
+              "RelativeDocumentMoniker": "QLNuoc.Web.API\\Controllers\\LichSuDonHangController.cs",
+              "ToolTip": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\Controllers\\LichSuDonHangController.cs",
+              "RelativeToolTip": "QLNuoc.Web.API\\Controllers\\LichSuDonHangController.cs",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAYwIwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T03:11:03.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "KhachHangController.cs",
+              "DocumentMoniker": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\Controllers\\KhachHangController.cs",
+              "RelativeDocumentMoniker": "QLNuoc.Web.API\\Controllers\\KhachHangController.cs",
+              "ToolTip": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\Controllers\\KhachHangController.cs",
+              "RelativeToolTip": "QLNuoc.Web.API\\Controllers\\KhachHangController.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAgwFMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T03:10:47.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "DiemDanhController.cs",
+              "DocumentMoniker": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\Controllers\\DiemDanhController.cs",
+              "RelativeDocumentMoniker": "QLNuoc.Web.API\\Controllers\\DiemDanhController.cs",
+              "ToolTip": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\Controllers\\DiemDanhController.cs",
+              "RelativeToolTip": "QLNuoc.Web.API\\Controllers\\DiemDanhController.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAgwH0AAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T03:09:24.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "MenuChiNhanhController.cs",
+              "DocumentMoniker": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\Controllers\\MenuChiNhanhController.cs",
+              "RelativeDocumentMoniker": "QLNuoc.Web.API\\Controllers\\MenuChiNhanhController.cs",
+              "ToolTip": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\Controllers\\MenuChiNhanhController.cs",
+              "RelativeToolTip": "QLNuoc.Web.API\\Controllers\\MenuChiNhanhController.cs",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAowJ0AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T17:19:53.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MenuChiNhanhDTO.cs",
+              "DocumentMoniker": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\DTO\\MenuChiNhanhDTO.cs",
+              "RelativeDocumentMoniker": "QLNuoc.Web.API\\DTO\\MenuChiNhanhDTO.cs",
+              "ToolTip": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\DTO\\MenuChiNhanhDTO.cs*",
+              "RelativeToolTip": "QLNuoc.Web.API\\DTO\\MenuChiNhanhDTO.cs*",
+              "ViewState": "AgIAADsAAAAAAAAAAAAAADkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T17:19:11.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "TaiKhoanController.cs.cs",
+              "DocumentMoniker": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\Controllers\\TaiKhoanController.cs.cs",
+              "RelativeDocumentMoniker": "QLNuoc.Web.API\\Controllers\\TaiKhoanController.cs.cs",
+              "ToolTip": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\Controllers\\TaiKhoanController.cs.cs*",
+              "RelativeToolTip": "QLNuoc.Web.API\\Controllers\\TaiKhoanController.cs.cs*",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAUwEsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T15:03:31.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ThongKeController.cs",
+              "DocumentMoniker": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\Controllers\\ThongKeController.cs",
+              "RelativeDocumentMoniker": "QLNuoc.Web.API\\Controllers\\ThongKeController.cs",
+              "ToolTip": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\Controllers\\ThongKeController.cs",
+              "RelativeToolTip": "QLNuoc.Web.API\\Controllers\\ThongKeController.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAkwG8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T13:35:03.998Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ChiTietDonHang.cs",
+              "DocumentMoniker": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\Models\\ChiTietDonHang.cs",
+              "RelativeDocumentMoniker": "QLNuoc.Web.API\\Models\\ChiTietDonHang.cs",
+              "ToolTip": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\Models\\ChiTietDonHang.cs",
+              "RelativeToolTip": "QLNuoc.Web.API\\Models\\ChiTietDonHang.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAowB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T06:14:56.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DonHangHistoryDTO.cs",
+              "DocumentMoniker": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\DTO\\DonHangHistoryDTO.cs",
+              "RelativeDocumentMoniker": "QLNuoc.Web.API\\DTO\\DonHangHistoryDTO.cs",
+              "ToolTip": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\DTO\\DonHangHistoryDTO.cs*",
+              "RelativeToolTip": "QLNuoc.Web.API\\DTO\\DonHangHistoryDTO.cs*",
+              "ViewState": "AgIAABgAAAAAAAAAAAAkwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T06:06:00.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "DonHangController.cs",
+              "DocumentMoniker": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\Controllers\\DonHangController.cs",
+              "RelativeDocumentMoniker": "QLNuoc.Web.API\\Controllers\\DonHangController.cs",
+              "ToolTip": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\Controllers\\DonHangController.cs",
+              "RelativeToolTip": "QLNuoc.Web.API\\Controllers\\DonHangController.cs",
+              "ViewState": "AgIAAN0AAAAAAAAAAAAgwOEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T04:53:10.922Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "DonHang.cs",
+              "DocumentMoniker": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\Models\\DonHang.cs",
+              "RelativeDocumentMoniker": "QLNuoc.Web.API\\Models\\DonHang.cs",
+              "ToolTip": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\Models\\DonHang.cs",
+              "RelativeToolTip": "QLNuoc.Web.API\\Models\\DonHang.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAqwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T04:52:56.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ChiTietDonHangDTO.cs",
+              "DocumentMoniker": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\DTO\\ChiTietDonHangDTO.cs",
+              "RelativeDocumentMoniker": "QLNuoc.Web.API\\DTO\\ChiTietDonHangDTO.cs",
+              "ToolTip": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\DTO\\ChiTietDonHangDTO.cs*",
+              "RelativeToolTip": "QLNuoc.Web.API\\DTO\\ChiTietDonHangDTO.cs*",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA5wAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T04:52:30.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TaoDonHangDTO.cs",
+              "DocumentMoniker": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\DTO\\TaoDonHangDTO.cs",
+              "RelativeDocumentMoniker": "QLNuoc.Web.API\\DTO\\TaoDonHangDTO.cs",
+              "ToolTip": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\DTO\\TaoDonHangDTO.cs*",
+              "RelativeToolTip": "QLNuoc.Web.API\\DTO\\TaoDonHangDTO.cs*",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAowBAAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T13:53:22.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\Program.cs",
+              "RelativeDocumentMoniker": "QLNuoc.Web.API\\Program.cs",
+              "ToolTip": "F:\\PhanMemMaNguonMo\\QuanLyQuanNuoc\\QLNuoc.Web.API\\QLNuoc.Web.API\\Program.cs",
+              "RelativeToolTip": "QLNuoc.Web.API\\Program.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAiwGMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T12:09:56.918Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 157,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
